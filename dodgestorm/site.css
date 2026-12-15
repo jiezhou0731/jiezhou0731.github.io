@@ -1,4 +1,4 @@
 html{background:#FFE5D4}body{margin:0;color:#2B2238;font:17px/1.6 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
-header{padding:28px 6vw 22px;display:grid;grid-template-columns:64px 1fr;gap:4px 18px;align-items:center;border-bottom:3px solid #2B2238}
-header img{grid-row:span 2;width:64px;height:64px;border-radius:14px}header b{font-size:26px;line-height:1}header span{font-size:13px;opacity:.7}
-main{max-width:680px;padding:10px 6vw 40px}h3{margin-top:28px}dt{font-weight:700;margin-top:14px}dd{margin:2px 0 0}a{color:inherit}footer{margin-top:36px;font-size:14px;opacity:.75}
+header{padding:28px 6vw 22px;display:flex;gap:18px;align-items:center;background:#2B2238;color:#FFF3E2}
+header img{width:64px;height:64px;border-radius:14px}header b{font-size:26px;line-height:1;display:block}header span{font-size:13px;opacity:.75}
+main{max-width:680px;padding:10px 6vw 40px}h3{margin-top:28px;color:#E8434F}dt{font-weight:700;margin-top:14px}dd{margin:2px 0 0}a{color:inherit}footer{margin-top:36px;font-size:14px;opacity:.75}
